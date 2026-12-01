@@ -10,7 +10,7 @@ set_site_information(
                 "reference tables, and a reactant mass calculator.",
     sources=["https://claude.ai/share/b7e1736d-2eae-4e7c-8e56-992901e4d860"],
     planning=["Copy of CS1 Final Project 1_ Design.pdf", "Copy of CS1 Final Project 0_ Pick a Problem (1).pdf"],
-    links=["https://github.com/mlalani-prog/chem-calculator.git"],
+    links=["https://mlalani-08.github.io/chem-calculator-website/"],
 )
 
 # ---------------------------------------------------------------- constants
